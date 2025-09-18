@@ -1,1 +1,3 @@
-export * from "./categories.service.js";
+import categoriesServices from "./categories.service.js";
+
+export { categoriesServices };
