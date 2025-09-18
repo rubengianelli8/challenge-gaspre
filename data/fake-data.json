@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Electrónica",
+    "subcategories": [
+      {
+        "id": 2,
+        "name": "Computadoras",
+        "subcategories": [
+          {
+            "id": 5,
+            "name": "Laptops",
+            "subcategories": [
+              { "id": 10, "name": "Ultrabooks", "subcategories": [] },
+              { "id": 11, "name": "Gaming", "subcategories": [] },
+              { "id": 12, "name": "2 en 1", "subcategories": [] }
+            ]
+          },
+          {
+            "id": 6,
+            "name": "Desktops",
+            "subcategories": [
+              { "id": 13, "name": "All-in-One", "subcategories": [] },
+              { "id": 14, "name": "Workstations", "subcategories": [] }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Celulares",
+        "subcategories": [
+          { "id": 7, "name": "Smartphones", "subcategories": [] },
+          {
+            "id": 8,
+            "name": "Accesorios",
+            "subcategories": [
+              { "id": 15, "name": "Fundas", "subcategories": [] },
+              { "id": 16, "name": "Cargadores", "subcategories": [] },
+              {
+                "id": 17,
+                "name": "Auriculares",
+                "subcategories": [
+                  { "id": 18, "name": "Bluetooth", "subcategories": [] },
+                  { "id": 19, "name": "Con cable", "subcategories": [] }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Hogar",
+    "subcategories": [
+      {
+        "id": 20,
+        "name": "Cocina",
+        "subcategories": [
+          { "id": 21, "name": "Heladeras", "subcategories": [] },
+          { "id": 22, "name": "Microondas", "subcategories": [] }
+        ]
+      },
+      {
+        "id": 23,
+        "name": "Limpieza",
+        "subcategories": [
+          { "id": 24, "name": "Aspiradoras", "subcategories": [] },
+          { "id": 25, "name": "Lavadoras", "subcategories": [] }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Deportes",
+    "subcategories": [
+      {
+        "id": 27,
+        "name": "Fitness",
+        "subcategories": [
+          { "id": 28, "name": "Mancuernas", "subcategories": [] },
+          { "id": 29, "name": "Cintas de correr", "subcategories": [] }
+        ]
+      },
+      {
+        "id": 30,
+        "name": "Ciclismo",
+        "subcategories": [
+          { "id": 31, "name": "Bicicletas de montaña", "subcategories": [] },
+          { "id": 32, "name": "Accesorios", "subcategories": [] }
+        ]
+      }
+    ]
+  }
+]
